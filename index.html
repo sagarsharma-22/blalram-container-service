@@ -1,0 +1,1655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blalram Container Service - Reliable container transport, rental, and storage solutions in Ankleshwar, Gujarat. Safe, on-time, and professional service you can trust.">
+  <title>Blalram Container Service | Reliable Container Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0f1f33;
+      --navy-deep: #091523;
+      --navy-soft: #162b45;
+      --saffron: #e8892a;
+      --saffron-light: #f4a24a;
+      --saffron-pale: #fff6ec;
+      --cream: #faf8f5;
+      --white: #ffffff;
+      --text: #243446;
+      --text-muted: #5f6f82;
+      --line: #e6e1da;
+      --radius: 14px;
+      --shadow: 0 12px 40px rgba(15, 31, 51, 0.08);
+      --shadow-lg: 0 24px 60px rgba(15, 31, 51, 0.14);
+      --transition: 0.28s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    p, h1, h2, h3, h4, h5, h6 { margin: 0; }
+    ul { margin: 0; padding: 0; list-style: none; }
+    button { font: inherit; color: inherit; background: none; border: none; padding: 0; cursor: pointer; }
+
+    .container {
+      width: min(1200px, calc(100% - 48px));
+      margin: 0 auto;
+    }
+
+    /* Utility */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--saffron);
+      margin-bottom: 18px;
+    }
+    .eyebrow::before {
+      content: '';
+      width: 32px;
+      height: 2px;
+      background: var(--saffron);
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+    .section-heading {
+      max-width: 640px;
+      margin-bottom: 56px;
+    }
+    .section-heading.centered {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+    .section-heading.centered .eyebrow { justify-content: center; }
+    .section-heading.centered .eyebrow::after {
+      content: '';
+      width: 32px;
+      height: 2px;
+      background: var(--saffron);
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+    .section-heading h2 {
+      font-family: 'DM Serif Display', Georgia, serif;
+      font-size: clamp(32px, 4.8vw, 52px);
+      line-height: 1.15;
+      color: var(--navy);
+      margin-bottom: 18px;
+      letter-spacing: -0.01em;
+    }
+    .section-heading h2 .accent { color: var(--saffron); }
+    .section-heading p {
+      font-size: 17px;
+      color: var(--text-muted);
+      line-height: 1.8;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 30px;
+      font-size: 15px;
+      font-weight: 700;
+      border-radius: 6px;
+      transition: all var(--transition);
+      white-space: nowrap;
+      border: 1.5px solid transparent;
+    }
+    .btn-primary {
+      background: var(--saffron);
+      color: #fff;
+      box-shadow: 0 8px 24px rgba(232, 137, 42, 0.28);
+    }
+    .btn-primary:hover {
+      background: #d97a1f;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(232, 137, 42, 0.36);
+    }
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      border-color: rgba(255,255,255,0.55);
+    }
+    .btn-outline:hover {
+      background: rgba(255,255,255,0.1);
+      border-color: #fff;
+      transform: translateY(-2px);
+    }
+    .btn-outline-dark {
+      background: transparent;
+      color: var(--navy);
+      border-color: #cfd7e2;
+    }
+    .btn-outline-dark:hover {
+      border-color: var(--navy);
+      background: #f6f8fa;
+    }
+    .btn svg { width: 18px; height: 18px; flex-shrink: 0; }
+
+    /* Header */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      padding: 18px 0;
+      transition: all 0.35s ease;
+      background: transparent;
+    }
+    .site-header.scrolled {
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: saturate(140%) blur(14px);
+      box-shadow: 0 4px 24px rgba(15, 31, 51, 0.06);
+      padding: 14px 0;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+    .brand-mark {
+      width: 46px;
+      height: 46px;
+      background: var(--saffron);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      flex-shrink: 0;
+      box-shadow: 0 6px 16px rgba(232, 137, 42, 0.3);
+    }
+    .brand-mark svg { width: 26px; height: 26px; }
+    .brand-name {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+    .brand-name strong {
+      font-size: 22px;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: -0.01em;
+      transition: color 0.3s ease;
+    }
+    .brand-name span {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.72);
+      margin-top: 5px;
+      transition: color 0.3s ease;
+    }
+    .site-header.scrolled .brand-name strong { color: var(--navy); }
+    .site-header.scrolled .brand-name span { color: var(--text-muted); }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+    .nav-links a {
+      font-size: 14px;
+      font-weight: 600;
+      color: rgba(255,255,255,0.86);
+      transition: color 0.25s ease;
+      position: relative;
+    }
+    .nav-links a:hover { color: #fff; }
+    .site-header.scrolled .nav-links a { color: var(--text); }
+    .site-header.scrolled .nav-links a:hover { color: var(--saffron); }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 24px;
+      background: var(--saffron);
+      color: #fff !important;
+      font-size: 14px;
+      font-weight: 700;
+      border-radius: 6px;
+      transition: all var(--transition);
+      box-shadow: 0 6px 18px rgba(232, 137, 42, 0.28);
+    }
+    .nav-cta:hover { background: #d97a1f; transform: translateY(-1px); }
+    .nav-cta svg { width: 16px; height: 16px; }
+
+    .menu-toggle {
+      display: none;
+      width: 46px;
+      height: 46px;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      border-radius: 8px;
+      margin-left: auto;
+    }
+    .menu-toggle span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: #fff;
+      border-radius: 2px;
+      transition: all 0.3s ease;
+    }
+    .site-header.scrolled .menu-toggle span { background: var(--navy); }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 140px 0 90px;
+      background: var(--navy-deep);
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+    .hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 40%;
+      filter: saturate(0.2) brightness(0.55);
+    }
+    .hero-bg::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(100deg, rgba(9, 21, 35, 0.92) 0%, rgba(9, 21, 35, 0.78) 42%, rgba(9, 21, 35, 0.45) 100%),
+        linear-gradient(180deg, rgba(9, 21, 35, 0.35) 0%, rgba(9, 21, 35, 0.05) 40%, rgba(9, 21, 35, 0.55) 100%);
+    }
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 48px;
+      align-items: end;
+    }
+    .hero-copy { padding: 20px 0; max-width: 720px; }
+    .hero .eyebrow { color: #f4a24a; margin-bottom: 24px; }
+    .hero .eyebrow::before { background: #f4a24a; }
+    .hero h1 {
+      font-family: 'DM Serif Display', Georgia, serif;
+      font-size: clamp(40px, 6vw, 74px);
+      line-height: 1.08;
+      color: #fff;
+      letter-spacing: -0.01em;
+      margin-bottom: 26px;
+    }
+    .hero h1 .accent {
+      color: var(--saffron-light);
+      font-style: italic;
+    }
+    .hero-lead {
+      font-size: 18px;
+      line-height: 1.85;
+      color: rgba(255,255,255,0.8);
+      max-width: 600px;
+      margin-bottom: 38px;
+    }
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 44px;
+    }
+    .hero-trust {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      flex-wrap: wrap;
+      padding-top: 28px;
+      border-top: 1px solid rgba(255,255,255,0.14);
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      color: rgba(255,255,255,0.82);
+    }
+    .trust-item .icon {
+      width: 20px;
+      height: 20px;
+      color: var(--saffron-light);
+      flex-shrink: 0;
+    }
+    .trust-item .icon svg { width: 20px; height: 20px; display: block; }
+
+    .hero-panel {
+      justify-self: end;
+      width: min(420px, 100%);
+      background: rgba(255, 255, 255, 0.96);
+      border-radius: 16px;
+      padding: 34px 32px 30px;
+      box-shadow: 0 24px 70px rgba(0,0,0,0.22);
+      backdrop-filter: blur(6px);
+    }
+    .hero-panel .panel-label {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--saffron);
+      margin-bottom: 10px;
+      display: block;
+    }
+    .hero-panel h3 {
+      font-family: 'DM Serif Display', Georgia, serif;
+      font-size: 28px;
+      color: var(--navy);
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+    .hero-panel > p {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.75;
+      margin-bottom: 24px;
+    }
+    .panel-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-bottom: 26px;
+    }
+    .stat {
+      padding: 18px 16px;
+      background: #f7f8fa;
+      border-radius: 10px;
+      border: 1px solid #eef0f3;
+    }
+    .stat .num {
+      display: block;
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1;
+      margin-bottom: 6px;
+      letter-spacing: -0.02em;
+    }
+    .stat .num span { color: var(--saffron); }
+    .stat .label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .panel-cta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 20px;
+      background: var(--navy);
+      color: #fff;
+      border-radius: 10px;
+      transition: all var(--transition);
+    }
+    .panel-cta:hover { background: #162f4d; transform: translateY(-2px); }
+    .panel-cta .cta-text small {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      color: rgba(255,255,255,0.65);
+      letter-spacing: 0.04em;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+    }
+    .panel-cta .cta-text strong {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+    .panel-cta .cta-icon {
+      width: 44px;
+      height: 44px;
+      background: var(--saffron);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .panel-cta .cta-icon svg { width: 20px; height: 20px; }
+
+    /* Services */
+    .services {
+      padding: 110px 0;
+      background: var(--cream);
+      position: relative;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 28px;
+    }
+    .service-card {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 36px 30px 32px;
+      border: 1px solid #ece8e2;
+      transition: all var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: var(--saffron);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.35s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: transparent;
+    }
+    .service-card:hover::before { transform: scaleX(1); }
+    .service-icon {
+      width: 60px;
+      height: 60px;
+      background: var(--saffron-pale);
+      color: var(--saffron);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+    .service-icon svg { width: 30px; height: 30px; }
+    .service-card h3 {
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 12px;
+      line-height: 1.3;
+    }
+    .service-card p {
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.75;
+    }
+    .service-card .card-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 20px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy);
+      transition: gap 0.25s ease, color 0.25s ease;
+    }
+    .service-card .card-link svg { width: 16px; height: 16px; color: var(--saffron); }
+    .service-card:hover .card-link { gap: 12px; color: var(--saffron); }
+
+    /* About / Why */
+    .about {
+      padding: 110px 0;
+      background: #fff;
+      overflow: hidden;
+    }
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 72px;
+      align-items: center;
+    }
+    .about-media {
+      position: relative;
+      padding: 20px;
+    }
+    .about-media .img-main {
+      border-radius: 16px;
+      overflow: hidden;
+      aspect-ratio: 4 / 5;
+      background: #d9dde2;
+      box-shadow: var(--shadow-lg);
+    }
+    .about-media .img-main img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: saturate(0.15) brightness(0.96) contrast(1.02);
+      transition: transform 0.6s ease;
+    }
+    .about-media:hover .img-main img { transform: scale(1.02); }
+    .about-badge {
+      position: absolute;
+      right: 0;
+      bottom: 48px;
+      background: var(--saffron);
+      color: #fff;
+      padding: 28px 30px 24px;
+      border-radius: 14px;
+      min-width: 180px;
+      box-shadow: 0 16px 36px rgba(232, 137, 42, 0.35);
+    }
+    .about-badge .big {
+      display: block;
+      font-family: 'DM Serif Display', Georgia, serif;
+      font-size: 48px;
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .about-badge span {
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.5;
+      letter-spacing: 0.02em;
+    }
+    .about-frame {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 180px;
+      height: 180px;
+      border-top: 3px solid var(--saffron);
+      border-left: 3px solid var(--saffron);
+      border-radius: 18px 0 0 0;
+      z-index: 0;
+    }
+    .about-media .img-main { position: relative; z-index: 1; }
+    .about-badge { z-index: 2; }
+
+    .about-content .section-heading { margin-bottom: 32px; }
+    .about-points {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px 28px;
+      margin: 32px 0 36px;
+    }
+    .point {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .point-icon {
+      width: 38px;
+      height: 38px;
+      background: var(--saffron-pale);
+      color: var(--saffron);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .point-icon svg { width: 20px; height: 20px; }
+    .point h4 {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+    .point p {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+    .about-signature {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      flex-wrap: wrap;
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
+    }
+    .signature-note {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      max-width: 320px;
+    }
+    .signature-note .line {
+      width: 3px;
+      height: 42px;
+      background: var(--saffron);
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+    .signature-note p {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.7;
+      font-style: italic;
+    }    /* Process */
+    .process {
+      padding: 100px 0;
+      background: var(--navy);
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+    .process::before {
+      content: '';
+      position: absolute;
+      top: -120px;
+      right: -120px;
+      width: 380px;
+      height: 380px;
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 50%;
+    }
+    .process::after {
+      content: '';
+      position: absolute;
+      bottom: -80px;
+      left: -80px;
+      width: 260px;
+      height: 260px;
+      border: 1px solid rgba(255,255,255,0.05);
+      border-radius: 50%;
+    }
+    .process .section-heading h2 { color: #fff; }
+    .process .section-heading p { color: rgba(255,255,255,0.7); }
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 32px;
+      position: relative;
+    }
+    .process-grid::before {
+      content: '';
+      position: absolute;
+      top: 34px;
+      left: 8%;
+      right: 8%;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(232,137,42,0.1), rgba(232,137,42,0.5), rgba(232,137,42,0.1));
+    }
+    .step {
+      position: relative;
+      padding: 0 10px;
+      text-align: center;
+    }
+    .step-num {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 24px;
+      background: var(--navy);
+      border: 2px solid var(--saffron);
+      color: var(--saffron-light);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: 800;
+      position: relative;
+      z-index: 1;
+    }
+    .step h3 {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 10px;
+      color: #fff;
+    }
+    .step p {
+      font-size: 14px;
+      color: rgba(255,255,255,0.68);
+      line-height: 1.75;
+      max-width: 240px;
+      margin: 0 auto;
+    }
+
+    /* CTA Banner */
+    .cta-banner {
+      padding: 0;
+      background: var(--cream);
+    }
+    .cta-box {
+      background: linear-gradient(120deg, #f6efe7 0%, #fbf6f0 100%);
+      border: 1px solid #eadfce;
+      border-radius: 20px;
+      padding: 52px 56px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+      margin-top: -40px;
+      position: relative;
+      z-index: 5;
+      box-shadow: 0 16px 40px rgba(15,31,51,0.06);
+    }
+    .cta-box h2 {
+      font-family: 'DM Serif Display', Georgia, serif;
+      font-size: clamp(28px, 3.8vw, 40px);
+      color: var(--navy);
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+    .cta-box p {
+      font-size: 16px;
+      color: var(--text-muted);
+      line-height: 1.75;
+      max-width: 620px;
+    }
+    .cta-box-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-shrink: 0;
+      flex-wrap: wrap;
+    }
+
+    /* Contact */
+    .contact {
+      padding: 100px 0 110px;
+      background: var(--cream);
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: 48px;
+      align-items: stretch;
+    }
+    .contact-info .section-heading { margin-bottom: 36px; }
+    .info-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .info-card {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      padding: 22px 24px;
+      background: #fff;
+      border: 1px solid #ece8e2;
+      border-radius: 12px;
+      transition: all var(--transition);
+    }
+    .info-card:hover {
+      box-shadow: var(--shadow);
+      border-color: transparent;
+      transform: translateY(-2px);
+    }
+    .info-icon {
+      width: 50px;
+      height: 50px;
+      background: var(--saffron-pale);
+      color: var(--saffron);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .info-icon svg { width: 22px; height: 22px; }
+    .info-card h4 {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+    .info-card p, .info-card a {
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+    .info-card a:hover { color: var(--saffron); }
+    .info-card .hint {
+      display: block;
+      font-size: 12px;
+      color: #8a96a5;
+      margin-top: 6px;
+    }
+
+    .contact-form-wrap {
+      background: #fff;
+      border: 1px solid #ece8e2;
+      border-radius: 18px;
+      padding: 40px 36px;
+      box-shadow: var(--shadow);
+    }
+    .contact-form-wrap h3 {
+      font-family: 'DM Serif Display', Georgia, serif;
+      font-size: 30px;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .contact-form-wrap > p {
+      font-size: 15px;
+      color: var(--text-muted);
+      margin-bottom: 28px;
+      line-height: 1.7;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    .field { display: flex; flex-direction: column; gap: 8px; }
+    .field.full { grid-column: span 2; }
+    .field label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: 14px 16px;
+      font: inherit;
+      font-size: 15px;
+      color: var(--text);
+      background: #fbfaf8;
+      border: 1px solid #ddd7ce;
+      border-radius: 8px;
+      outline: none;
+      transition: all 0.2s ease;
+      min-width: 0;
+    }
+    .field input::placeholder, .field textarea::placeholder { color: #9aa5b3; }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      border-color: var(--saffron);
+      box-shadow: 0 0 0 4px rgba(232, 137, 42, 0.08);
+      background: #fff;
+    }
+    .field textarea { resize: vertical; min-height: 130px; }
+    .form-actions {
+      margin-top: 24px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .form-note {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+    .form-feedback {
+      display: none;
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.6;
+    }
+    .form-feedback.show { display: block; }
+    .form-feedback.success {
+      background: #eef8f1;
+      color: #1f6a41;
+      border: 1px solid #cfe8d8;
+    }
+    .form-feedback.error {
+      background: #fff5f3;
+      color: #a63a2b;
+      border: 1px solid #f2d6d2;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #0a1624;
+      color: #d7dfe8;
+      padding: 72px 0 0;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.5fr) minmax(0, 0.5fr) minmax(0, 0.8fr);
+      gap: 44px;
+      padding-bottom: 44px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .footer-brand .brand { margin-bottom: 22px; display: inline-flex; }
+    .footer-brand .brand-name strong { color: #fff; }
+    .footer-brand .brand-name span { color: rgba(255,255,255,0.6); }
+    .footer-brand > p {
+      font-size: 15px;
+      line-height: 1.85;
+      color: rgba(255,255,255,0.68);
+      max-width: 340px;
+      margin-bottom: 24px;
+    }
+    .footer-social {
+      display: flex;
+      gap: 10px;
+    }
+    .footer-social a {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      transition: all 0.25s ease;
+    }
+    .footer-social a:hover { background: var(--saffron); border-color: var(--saffron); transform: translateY(-2px); }
+    .footer-social svg { width: 18px; height: 18px; }
+    .footer-col h4 {
+      font-size: 15px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 20px;
+      letter-spacing: 0.01em;
+    }
+    .footer-col ul { display: flex; flex-direction: column; gap: 12px; }
+    .footer-col ul a {
+      font-size: 14px;
+      color: rgba(255,255,255,0.68);
+      transition: color 0.25s ease;
+    }
+    .footer-col ul a:hover { color: var(--saffron-light); }
+    .footer-contact li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-size: 14px;
+      color: rgba(255,255,255,0.72);
+      line-height: 1.7;
+    }
+    .footer-contact li svg {
+      width: 18px;
+      height: 18px;
+      color: var(--saffron-light);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .footer-contact a { color: rgba(255,255,255,0.8); }
+    .footer-contact a:hover { color: var(--saffron-light); }
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 26px 0 34px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.5);
+      flex-wrap: wrap;
+    }
+    .footer-bottom a { color: rgba(255,255,255,0.68); }
+    .footer-bottom a:hover { color: #fff; }
+
+    /* Responsive */
+    @media (max-width: 1120px) {
+      .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 980px) {
+      .menu-toggle { display: inline-flex; }
+      .nav-links {
+        position: absolute;
+        top: calc(100% + 12px);
+        left: 12px;
+        right: 12px;
+        background: #fff;
+        border-radius: 14px;
+        padding: 20px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 6px;
+        box-shadow: 0 18px 40px rgba(15,31,51,0.12);
+        border: 1px solid #ece8e2;
+        display: none;
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a {
+        color: var(--navy);
+        padding: 10px 4px;
+        font-size: 15px;
+      }
+      .nav-links li:last-child { margin-top: 8px; }
+      .nav-cta { width: 100%; justify-content: center; }
+      .hero { min-height: auto; padding: 130px 0 72px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+      .hero-panel { justify-self: start; max-width: 520px; }
+      .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 44px; }
+      .about-media { max-width: 680px; padding: 16px; }
+      .cta-box { flex-direction: column; align-items: flex-start; padding: 38px 28px; }
+    }
+    @media (max-width: 700px) {
+      .container { width: min(1200px, calc(100% - 40px)); }
+      .services { padding: 84px 0; }
+      .about, .contact { padding: 84px 0; }
+      .process { padding: 84px 0; }
+      .services-grid { grid-template-columns: 1fr; }
+      .process-grid { grid-template-columns: 1fr; gap: 28px; }
+      .process-grid::before { display: none; }
+      .step { text-align: left; display: flex; gap: 18px; align-items: flex-start; padding: 0; }
+      .step-num { margin: 0; width: 54px; height: 54px; font-size: 17px; flex-shrink: 0; }
+      .step p { max-width: none; margin: 0; }
+      .about-points { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+      .field.full { grid-column: span 1; }
+      .contact-form-wrap { padding: 30px 22px; }
+      .hero-trust { gap: 16px; }
+      .panel-stats { grid-template-columns: 1fr 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .about-badge { right: 10px; bottom: 24px; padding: 22px 24px; min-width: 150px; }
+      .about-badge .big { font-size: 40px; }
+    }
+    @media (max-width: 420px) {
+      .hero h1 { font-size: 40px; }
+      .hero-actions { flex-direction: column; align-items: stretch; }
+      .hero-actions .btn { justify-content: center; }
+      .panel-stats { grid-template-columns: 1fr; }
+      .btn { white-space: normal; text-align: center; justify-content: center; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Blalram Container Service home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 7.5 12 3l9 4.5-9 4.5-9-4.5Z"/>
+            <path d="M3 7.5V16l9 5 9-5V7.5"/>
+            <path d="M12 12v9"/>
+            <path d="m7.5 5.25 9 4.5"/>
+          </svg>
+        </span>
+        <span class="brand-name">
+          <strong>Blalram</strong>
+          <span>Container Service</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#process" class="nav-link">How It Works</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li>
+          <a class="nav-cta" href="tel:+919023165317">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92Z"/>
+            </svg>
+            <span>Call Now</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=2070&auto=format&fit=crop" alt="" width="2070" height="1380" fetchpriority="high" decoding="async">
+    </div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Trusted Container Solutions</p>
+        <h1>Safe, Reliable &amp; <span class="accent">On-Time</span> Container Services</h1>
+        <p class="hero-lead">Blalram Container Service delivers dependable container transport, rental, and storage solutions. We handle your goods with care, professionalism, and a commitment to being on time &mdash; every time.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">
+            <span>Get a Free Quote</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a class="btn btn-outline" href="#services">
+            <span>Explore Services</span>
+          </a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item">
+            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>On-Time Delivery</span>
+          </div>
+          <div class="trust-item">
+            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3 8-10V7l-8-4-8 4v5c0 7 8 10 8 10Z"/></svg></span>
+            <span>Safe &amp; Secure Handling</span>
+          </div>
+          <div class="trust-item">
+            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v6l4 2"/><circle cx="12" cy="12" r="9"/></svg></span>
+            <span>24/7 Support</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-panel">
+        <span class="panel-label">Your Trusted Partner</span>
+        <h3>Moving Your Business Forward</h3>
+        <p>From single container moves to regular transport &mdash; we deliver service you can count on.</p>
+        <div class="panel-stats">
+          <div class="stat">
+            <span class="num">500<span>+</span></span>
+            <span class="label">Deliveries Completed</span>
+          </div>
+          <div class="stat">
+            <span class="num">100<span>%</span></span>
+            <span class="label">Safe Handling</span>
+          </div>
+          <div class="stat">
+            <span class="num">24<span>/7</span></span>
+            <span class="label">Customer Support</span>
+          </div>
+          <div class="stat">
+            <span class="num">On<span>-</span>Time</span>
+            <span class="label">Reliable Service</span>
+          </div>
+        </div>
+        <a class="panel-cta" href="tel:+919023165317">
+          <span class="cta-text">
+            <small>Call for a free quote</small>
+            <strong>+91 90231 65317</strong>
+          </span>
+          <span class="cta-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92Z"/></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-heading centered">
+        <p class="eyebrow">What We Do</p>
+        <h2>Complete Container <span class="accent">Services</span></h2>
+        <p>From transport to storage, we provide end-to-end container solutions tailored to your business needs &mdash; with reliability you can trust.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/>
+              <path d="M15 18H9"/>
+              <path d="M19 18h2a1 1 0 0 0 1-1v-5l-4-4h-4v10"/>
+              <circle cx="7.5" cy="18.5" r="2.5"/>
+              <circle cx="17.5" cy="18.5" r="2.5"/>
+            </svg>
+          </div>
+          <h3>Container Transport</h3>
+          <p>Safe and timely container transportation for your goods. Our experienced drivers and well-maintained fleet ensure your cargo reaches its destination on schedule.</p>
+          <a class="card-link" href="#contact"><span>Get a quote</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 8V6a2 2 0 0 0-2-2h-3"/>
+              <path d="M3 16v2a2 2 0 0 0 2 2h3"/>
+              <path d="M21 16v2a2 2 0 0 1-2 2h-3"/>
+              <path d="M3 8V6a2 2 0 0 1 2-2h3"/>
+              <rect x="7" y="8" width="10" height="8" rx="1"/>
+            </svg>
+          </div>
+          <h3>Container Rental</h3>
+          <p>Flexible container rental options for short-term and long-term needs. Quality containers available in multiple sizes to fit your storage or shipping requirements.</p>
+          <a class="card-link" href="#contact"><span>Get a quote</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9h18v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9Z"/>
+              <path d="m3 9 2.45-4.9A2 2 0 0 1 7.24 3h9.52a2 2 0 0 1 1.79 1.1L21 9"/>
+              <path d="M12 3v6"/>
+            </svg>
+          </div>
+          <h3>Storage Solutions</h3>
+          <p>Secure and spacious container storage for your materials and goods. Keep your inventory protected with our reliable, weather-resistant storage options.</p>
+          <a class="card-link" href="#contact"><span>Get a quote</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 3v4a1 1 0 0 0 1 1h4"/>
+              <path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2Z"/>
+              <path d="M9 13h6"/>
+              <path d="M9 17h6"/>
+            </svg>
+          </div>
+          <h3>Loading &amp; Unloading</h3>
+          <p>Professional loading and unloading support handled with care. Our team ensures safe handling of your goods to prevent damage and save you time.</p>
+          <a class="card-link" href="#contact"><span>Get a quote</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- About / Why Choose Us -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-media">
+        <div class="about-frame" aria-hidden="true"></div>
+        <div class="img-main">
+          <img src="https://images.unsplash.com/photo-1605745341112-85968b19335b?q=80&w=1200&auto=format&fit=crop" alt="Shipping containers stacked at a logistics yard" loading="lazy" decoding="async" width="1200" height="1500">
+        </div>
+        <div class="about-badge">
+          <span class="big">100%</span>
+          <span>Commitment to<br>Safe Delivery</span>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <div class="section-heading">
+          <p class="eyebrow">Why Choose Us</p>
+          <h2>A Name You Can <span class="accent">Trust</span> for Container Services</h2>
+          <p>Blalram Container Service is built on trust, hard work, and a simple promise: your goods are handled safely and delivered on time. We treat every shipment &mdash; big or small &mdash; with the same care and professionalism.</p>
+        </div>
+
+        <div class="about-points">
+          <div class="point">
+            <div class="point-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3 8-10V7l-8-4-8 4v5c0 7 8 10 8 10Z"/><path d="m9 12 2 2 4-5"/></svg>
+            </div>
+            <div>
+              <h4>Safe Handling</h4>
+              <p>Your goods are protected with proper care at every step.</p>
+            </div>
+          </div>
+          <div class="point">
+            <div class="point-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div>
+              <h4>On-Time Service</h4>
+              <p>We value your time and deliver when we promise.</p>
+            </div>
+          </div>
+          <div class="point">
+            <div class="point-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <h4>Experienced Team</h4>
+              <p>Skilled people who know containers and logistics.</p>
+            </div>
+          </div>
+          <div class="point">
+            <div class="point-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z"/></svg>
+            </div>
+            <div>
+              <h4>Honest Pricing</h4>
+              <p>Fair, transparent rates with no hidden surprises.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-signature">
+          <a class="btn btn-primary" href="#contact">Talk to Us</a>
+          <div class="signature-note">
+            <span class="line" aria-hidden="true"></span>
+            <p>"Your cargo, our responsibility &mdash; delivered with care."</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-heading centered">
+        <p class="eyebrow">How It Works</p>
+        <h2>Simple Process, <span class="accent">Smooth</span> Delivery</h2>
+        <p>Getting started is easy. We keep things straightforward so you can focus on your business while we handle the rest.</p>
+      </div>
+
+      <div class="process-grid">
+        <div class="step">
+          <div class="step-num">01</div>
+          <div>
+            <h3>Get in Touch</h3>
+            <p>Call us or send an enquiry with your container requirements.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <div>
+            <h3>Get a Quote</h3>
+            <p>We share a fair, transparent quote tailored to your needs.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <div>
+            <h3>We Handle It</h3>
+            <p>Our team picks up, transports, or stores your container safely.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <div>
+            <h3>Delivered On Time</h3>
+            <p>Your goods reach the destination safely and right on schedule.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <div class="cta-banner">
+    <div class="container">
+      <div class="cta-box">
+        <div>
+          <h2>Need a Container Service You Can Rely On?</h2>
+          <p>Let's talk. Get a free quote today and experience professional, hassle-free container service.</p>
+        </div>
+        <div class="cta-box-actions">
+          <a class="btn btn-primary" href="tel:+919023165317">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92Z"/></svg>
+            <span>+91 90231 65317</span>
+          </a>
+          <a class="btn btn-outline-dark" href="https://wa.me/919023165317" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <div class="section-heading">
+          <p class="eyebrow">Contact Us</p>
+          <h2>Let's Get Your <span class="accent">Container</span> Moving</h2>
+          <p>Reach out for a free quote or to discuss your requirements. We're here to help and ready to serve.</p>
+        </div>
+
+        <div class="info-cards">
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92Z"/></svg>
+            </div>
+            <div>
+              <h4>Call Us</h4>
+              <p><a href="tel:+919023165317">+91 90231 65317</a></p>
+              <span class="hint">Mon&ndash;Sat, 8:00 AM &ndash; 8:00 PM</span>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/></svg>
+            </div>
+            <div>
+              <h4>WhatsApp</h4>
+              <p><a href="https://wa.me/919023165317" target="_blank" rel="noopener noreferrer">Chat with us on WhatsApp</a></p>
+              <span class="hint">Quick replies for quotes &amp; enquiries</span>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <h4>Visit Us</h4>
+              <p>Ankleshwar, Gujarat</p>
+              <span class="hint">Serving Ankleshwar and nearby areas</span>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" fill="none" stroke="none"/><path d="M4 6h16v12H4z"/><path d="m22 6-10 7L2 6"/></svg>
+            </div>
+            <div>
+              <h4>Email</h4>
+              <p><a href="mailto:sandeepkaushik1010@gmail.com">sandeepkaushik1010@gmail.com</a></p>
+              <span class="hint">We'll get back to you within 24 hours</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap">
+        <h3>Request a Free Quote</h3>
+        <p>Fill in the details below and we'll get back to you with a fair quote.</p>
+        <form id="quote-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" autocomplete="name" placeholder="Your name" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+91 XXXXX XXXXX" required>
+            </div>
+            <div class="field">
+              <label for="service">Service Needed</label>
+              <select id="service" name="service">
+                <option value="Container Transport">Container Transport</option>
+                <option value="Container Rental">Container Rental</option>
+                <option value="Storage Solution">Storage Solution</option>
+                <option value="Loading &amp; Unloading">Loading &amp; Unloading</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="location">Pickup / Location</label>
+              <input type="text" id="location" name="location" placeholder="City or area">
+            </div>
+            <div class="field full">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" placeholder="Tell us about your requirement (container size, dates, goods type, etc.)"></textarea>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">
+              <span>Send Enquiry</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22 11 13 2 9z"/></svg>
+            </button>
+            <p class="form-note">By submitting, you'll be redirected to WhatsApp with your enquiry details.</p>
+          </div>
+          <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#home" aria-label="Blalram Container Service home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 7.5 12 3l9 4.5-9 4.5-9-4.5Z"/>
+                <path d="M3 7.5V16l9 5 9-5V7.5"/>
+                <path d="M12 12v9"/>
+                <path d="m7.5 5.25 9 4.5"/>
+              </svg>
+            </span>
+            <span class="brand-name">
+              <strong>Blalram</strong>
+              <span>Container Service</span>
+            </span>
+          </a>
+          <p>Your trusted partner for container transport, rental, and storage. We deliver safe, reliable, and on-time service you can count on.</p>
+          <div class="footer-social">
+            <a href="https://wa.me/919023165317" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/></svg>
+            </a>
+            <a href="tel:+919023165317" aria-label="Phone">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92Z"/></svg>
+            </a>
+            <a href="mailto:sandeepkaushik1010@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4z"/><path d="m22 6-10 7L2 6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#process">How It Works</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Container Transport</a></li>
+            <li><a href="#services">Container Rental</a></li>
+            <li><a href="#services">Storage Solutions</a></li>
+            <li><a href="#services">Loading &amp; Unloading</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul class="footer-contact">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Ankleshwar, Gujarat</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92Z"/></svg>
+              <a href="tel:+919023165317">+91 90231 65317</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m22 6-10 7L2 6"/></svg>
+              <a href="mailto:sandeepkaushik1010@gmail.com">sandeepkaushik1010@gmail.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Blalram Container Service. All rights reserved.</p>
+        <p>Safe. Reliable. On Time.</p>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      // Sticky header
+      var header = document.getElementById('site-header');
+      function handleScroll() {
+        if (window.scrollY > 10) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+      }
+      window.addEventListener('scroll', handleScroll, { passive: true });
+      handleScroll();
+
+      // Mobile menu
+      var toggle = document.getElementById('menu-toggle');
+      var navLinks = document.getElementById('nav-links');
+      toggle.addEventListener('click', function () {
+        var isOpen = navLinks.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', String(isOpen));
+        toggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+      });
+
+      // Close menu when a nav link is clicked
+      navLinks.querySelectorAll('a[href^="#"]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          navLinks.classList.remove('open');
+          toggle.setAttribute('aria-expanded', 'false');
+          toggle.setAttribute('aria-label', 'Open menu');
+        });
+      });
+
+      // Close menu when clicking outside
+      document.addEventListener('click', function (e) {
+        if (!navLinks.classList.contains('open')) return;
+        if (header.contains(e.target)) return;
+        navLinks.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Open menu');
+      });
+
+      // Footer year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Contact form -> WhatsApp
+      var form = document.getElementById('quote-form');
+      var feedback = document.getElementById('form-feedback');
+      var whatsappNumber = '919023165317'; // TODO: Replace with your WhatsApp number (country code + number, no + or spaces)
+
+      function showFeedback(message, type) {
+        feedback.textContent = message;
+        feedback.className = 'form-feedback show ' + type;
+      }
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('name').value.trim();
+        var phone = document.getElementById('phone').value.trim();
+        var service = document.getElementById('service').value;
+        var location = document.getElementById('location').value.trim();
+        var message = document.getElementById('message').value.trim();
+
+        if (!name || !phone) {
+          showFeedback('Please fill in your name and phone number so we can get back to you.', 'error');
+          return;
+        }
+
+        var text = 'Hello Blalram Container Service, I would like to request a quote.\n\n'
+          + 'Name: ' + name + '\n'
+          + 'Phone: ' + phone + '\n'
+          + 'Service: ' + service + '\n'
+          + (location ? ('Location: ' + location + '\n') : '')
+          + (message ? ('Message: ' + message) : '');
+
+        var url = 'https://wa.me/' + whatsappNumber + '?text=' + encodeURIComponent(text);
+        showFeedback('Opening WhatsApp with your enquiry details...', 'success');
+        window.open(url, '_blank', 'noopener');
+      });
+    })();
+  </script>
+</body>
+</html>
